@@ -25,4 +25,4 @@ HyperCOS is repeatedly tested by our experienced engineers, ensuring you its sta
 
 Check out our products and find out what best suits your need!
 
-https://socware.net
+## https://socware.net
