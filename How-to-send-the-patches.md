@@ -1,4 +1,8 @@
 # How to send the patches?
+## Become a developer
+
+### http://socware.net/?page_id=288
+
 ## Git commit your modification
 ## Generate the patches by git format-patch
 ```
