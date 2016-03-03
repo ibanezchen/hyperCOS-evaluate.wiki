@@ -1,4 +1,7 @@
 ## HyperCOS
+
+This repository provide a strip version, request a complete version <a href="http://socware.net/?page_id=300">HERE</a>
+
 The HyperCOS is a real time-operating system (RTOS) designed for various IoT applications. Its features include
 
 * Very small footprint
