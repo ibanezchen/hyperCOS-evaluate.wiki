@@ -9,6 +9,17 @@ $>git rebase origin/master
 $>mkdir -p patch
 $>git format-patch -o patch origin/master
 ```
+## Config the mail server to use
+```
+$>vi ~/.gitconfig
+[sendemail]
+	smtpencryption = tls
+	smtpserver = smtp.googlemail.com
+	smtpuser = $YOUR_EMAIL 
+	smtpserverport = 587
+	suppresscc = self
+
+```
 ## Send the patches
 ```
 git send-email --to socware.help@gmail.com --to hypercos@freelists.org patch/*
