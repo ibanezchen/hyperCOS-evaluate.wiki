@@ -6,7 +6,8 @@ In this example, we set a Wifi AP with
 #Build the image
 ```
 cd libsoc
-make clean && make net.elf.bin LDSCRIPT=rom.ld WIFI_SSID=hypercos PASSWD=hypercos
+make clean && make all LSCRIPT=rom.ld WIFI_SSID=hypercos WIFI_PASSWD=hypercos
+make clean && make all 
 ```
 #Create the image on the flash
 
@@ -30,3 +31,10 @@ bootC>
 bootC>U 2
 ```
 * Transmit libsoc/hello.elf.bin with xmodem.
+
+```
+bootC>g
+```
+* Boot the image with the 'g' command
+```
+```
