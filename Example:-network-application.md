@@ -28,6 +28,5 @@ bootC>
                                                                                                                                                      
 bootC>                                                                                                                                               
 bootC>U 2
-...
 ```
-select the nete.elf.bin 
+* Transmit libsoc/hello.elf.bin with xmodem.
