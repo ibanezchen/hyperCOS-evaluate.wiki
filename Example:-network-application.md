@@ -3,6 +3,7 @@ In this example, we set a Wifi AP with
 * Authentication: WPA_PSK_WPA2_PSK
 * SSID: hypercos
 * PASSWD: hypercos
+
 ##Build the image
 ```
 cd libsoc
