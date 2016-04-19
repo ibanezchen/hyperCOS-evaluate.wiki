@@ -1,8 +1,33 @@
 #Set up wifi AP
 In this example, we set a Wifi AP with 
-Authentication: WPA_PSK_WPA2_PSK
-SSID: hypercos
-PASSWD: hypercos
+* Authentication: WPA_PSK_WPA2_PSK
+* SSID: hypercos
+* PASSWD: hypercos
+#Build the image
 ```
 cd libsoc
-make clean && make net.elf.bin WIFI_SSID=hypercos PASSWD=hypercos
+make clean && make net.elf.bin LDSCRIPT=rom.ld WIFI_SSID=hypercos PASSWD=hypercos
+```
+#Create the image on the flash
+
+```
+ram   0x20000000, 0x00040000
+flash 0x10000000, 0x00400000, page=16K
+
+bootC>
+6 
+    h (help)                                                                                                                                         
+    g (go) addr                                                                                                                                      
+    d (dump) addr size                                                                                                                               
+    S (set) addr size pattern                                                                                                                        
+    l (load) addr                                                                                                                                    
+    E (erase) flash-offset size                                                                                                                      
+    f (flash read) flash-offset size addr                                                                                                            
+    F (flash write) flash-offset size addr                                                                                                           
+    U (update) partition-no(U help)                                                                                                                  
+                                                                                                                                                     
+bootC>                                                                                                                                               
+bootC>U 2
+...
+```
+select the nete.elf.bin 
