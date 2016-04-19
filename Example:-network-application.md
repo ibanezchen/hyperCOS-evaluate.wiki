@@ -1,4 +1,4 @@
-##Set up the wifi AP
+##Set up the WIFI AP
 In this example, we set a Wifi AP with 
 * Authentication: WPA_PSK_WPA2_PSK
 * SSID: hypercos
