@@ -76,3 +76,9 @@ Escape character is '^]'.
 Hello
 Hello
 ```
+And then the console shows following message
+```
+TCP_server_test start                                                                                                                                
+TCP server waiting for data...                                                                                                                       
+TCP server received data:Hello                                                      
+```
