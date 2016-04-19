@@ -10,7 +10,7 @@ cd libsoc
 make clean && make all LSCRIPT=rom.ld WIFI_SSID=hypercos WIFI_PASSWD=hypercos
 make clean && make all 
 ```
-#Create the image on the flash
+##Create the image on the flash
 
 ```
 ram   0x20000000, 0x00040000
