@@ -37,7 +37,7 @@ bootC>g
 ```
 * Boot the image with the 'g' command
 ```
- [T: 121494 M: common C: INFO F: config_init L: 115]: sta_ip_mode 1                                                                      
+[T: 121494 M: common C: INFO F: config_init L: 115]: sta_ip_mode 1                                                                      
 [T: 121498 M: common C: INFO F: config_init L: 133]: MacAddr 00:0c:43:76:87:22                                                                       
 [T: 121503 M: common C: INFO F: nvram_handler_init L: 230]: 0.4 Apr 18 2016 14:56:20                                                                 
 [T: 122017 M: common C: INFO F: wifi_scan_init L: 202]: WiFi scan init: SSID=MTK_AP                                                                                                                         
