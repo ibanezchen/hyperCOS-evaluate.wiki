@@ -1,9 +1,9 @@
-#Set up wifi AP
+##Set up the wifi AP
 In this example, we set a Wifi AP with 
 * Authentication: WPA_PSK_WPA2_PSK
 * SSID: hypercos
 * PASSWD: hypercos
-#Build the image
+##Build the image
 ```
 cd libsoc
 make clean && make all LSCRIPT=rom.ld WIFI_SSID=hypercos WIFI_PASSWD=hypercos
@@ -67,4 +67,12 @@ bootC>g
 TCP_server_test start                                                                                                                                
 
 ```
-
+##Connect
+```
+host-machine$>telnet 192l168.1.16 6500
+Trying 192.168.1.16...
+Connected to 192.168.1.16.
+Escape character is '^]'.
+Hello
+Hello
+```
