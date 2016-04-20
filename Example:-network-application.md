@@ -4,7 +4,7 @@ In this example, we set a Wifi AP with
 * SSID: hypercos
 * PASSWD: hypercos
 
-## build hyperCOS with cortex M config
+##Build hyperCOS with cortex M config
 ```
 $>cd $ws && git clone https://github.com/ibanezchen/hyperCOS.git
 $>cd $ws/hyperCOS
@@ -12,13 +12,13 @@ $>source bin/cfg-lib.h
 $>cfg_v7mTF
 $>make clean && make
 ```
-## install official board libraries
+##Install official board libraries
 ``` 
 $>cd $ws && git clone https://github.com/ibanezchen/liblinkit.git
 $>cd $ws/liblinkit
 $>make install
 ```
-##build the application
+##Build the application
 ```
 $>cd $ws && git clone https://github.com/ibanezchen/libsoc.git
 $>cd $ws/libsoc
