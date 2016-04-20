@@ -4,11 +4,25 @@ In this example, we set a Wifi AP with
 * SSID: hypercos
 * PASSWD: hypercos
 
-##Build the image
+## build hyperCOS with cortex M config
 ```
-cd libsoc
-make clean && make all LSCRIPT=rom.ld WIFI_SSID=hypercos WIFI_PASSWD=hypercos
-make clean && make all 
+$>cd $ws && git clone https://github.com/ibanezchen/hyperCOS.git
+$>cd $ws/hyperCOS
+$>source bin/cfg-lib.h
+$>cfg_v7mTF
+$>make clean && make
+```
+## install official board libraries
+``` 
+$>cd $ws && git clone https://github.com/ibanezchen/liblinkit.git
+$>cd $ws/liblinkit
+$>make install
+```
+##build the application
+```
+$>cd $ws && git clone https://github.com/ibanezchen/libsoc.git
+$>cd $ws/libsoc
+$>make clean && make all LSCRIPT=rom.ld WIFI_SSID=hypercos WIFI_PASSWD=hypercos
 ```
 ##Create the image on the flash
 
