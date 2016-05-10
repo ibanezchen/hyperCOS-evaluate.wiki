@@ -45,7 +45,7 @@ bootC>
 bootC>                                                                                                                                               
 bootC>U 2
 ```
-* Transmit libsoc/hello.elf.bin with xmodem.
+* Transmit libsoc/net.elf.bin with xmodem.
 
 ```
 bootC>g
