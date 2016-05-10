@@ -11,6 +11,7 @@ $>make clean && make
 $>cd $ws && git clone https://github.com/ibanezchen/liblinkit.git
 $>cd $ws/liblinkit
 $>make install
+
 ##Build javascript library
 ``` 
 $>cd $ws && git clone https://github.com/ibanezchen/jerryscript.git
