@@ -39,8 +39,8 @@ bootC>
     f (flash read) flash-offset size addr     
     F (flash write) flash-offset size addr 
     U (update) partition-no(U help)   
-                                                                                                                                                     
-bootC>                                                                                                                                               
+                                                                                
+bootC>                                               
 bootC>U 2
 ```
 * Transmit libsoc/hello-javascript.elf.bin with xmodem.
