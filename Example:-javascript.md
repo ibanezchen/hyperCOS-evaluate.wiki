@@ -12,15 +12,23 @@ $>cd $ws && git clone https://github.com/ibanezchen/liblinkit.git
 $>cd $ws/liblinkit
 $>make install
 ```
+##Build libsoc for target board
+```
+$>cd $ws && git clone https://github.com/ibanezchen/libsoc.git
+$>cd $ws/libsoc
+$>make clean && make all install SOC=linkit 
+```
 ##Build javascript library
 ``` 
+$>source ../prefix/arm-none-eabi/bin/cfg-linkit.sh && cfg_linkit
 $>cd $ws && git clone https://github.com/ibanezchen/jerryscript.git
 $>cd $ws/jerryscript && make -f targets/hyperc/Makefile all
 ```
 ##Build the application
 ```
-$>cd $ws && git clone https://github.com/ibanezchen/libsoc.git
-$>cd $ws/libsoc
+$>source ../prefix/arm-none-eabi/bin/cfg-linkit.sh && cfg_linkit
+$>cd $ws && git clone https://github.com/ibanezchen/libapp.git
+$>cd $ws/libapp
 $>make clean && make hello-javascript.elf.bin
 ```
 ##Create the image on the flash
