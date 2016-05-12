@@ -23,7 +23,7 @@ $>make clean && make all install SOC=linkit
 $>cd $ws && git clone https://github.com/ibanezchen/libapp.git
 $>cd $ws/libapp
 $>bin/bld-linkit.sh FROM=jerryscript
-$>source ../prefix/arm-none-eabi/bin/cfg-linkit && cfg_linkit
+$>source ../prefix/arm-none-eabi/bin/cfg-linkit.sh && cfg_linkit
 $>make hello-javascript.elf.bin
 ```
 ##Create the image on the flash
