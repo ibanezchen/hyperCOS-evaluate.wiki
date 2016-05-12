@@ -2,9 +2,9 @@
 ```
 $>cd $ws && git clone https://github.com/ibanezchen/hyperCOS.git
 $>cd $ws/hyperCOS
-$>source bin/cfg-lib.h
+$>source bin/cfg-lib.sh
 $>cfg_v7mTF
-$>make clean && make
+$>make clean && make all install
 ```
 ##Install official board libraries
 ``` 
@@ -18,18 +18,12 @@ $>cd $ws && git clone https://github.com/ibanezchen/libsoc.git
 $>cd $ws/libsoc
 $>make clean && make all install SOC=linkit 
 ```
-##Build javascript library
+##Build the libraries & application
 ``` 
-$>source ../prefix/arm-none-eabi/bin/cfg-linkit.sh && cfg_linkit
-$>cd $ws && git clone https://github.com/ibanezchen/jerryscript.git
-$>cd $ws/jerryscript && make -f targets/hyperc/Makefile all
-```
-##Build the application
-```
-$>source ../prefix/arm-none-eabi/bin/cfg-linkit.sh && cfg_linkit
 $>cd $ws && git clone https://github.com/ibanezchen/libapp.git
 $>cd $ws/libapp
-$>make clean && make hello-javascript.elf.bin
+$>bin/bld-linkit.sh FROM=jerryscript
+$>make hello-javascript.elf.bin
 ```
 ##Create the image on the flash
 
