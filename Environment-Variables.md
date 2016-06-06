@@ -18,4 +18,4 @@ These variables are usually set by a bash function defined in cfg-$SOC.sh, e.g.
 $>cd $ws/libapp
 $>source ../prefix/arm-nonoe-eabi/bin/cfg-linkit.sh
 $>cfg_linkit 
-``
+```
