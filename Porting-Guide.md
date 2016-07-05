@@ -8,8 +8,8 @@
 * Is the flash driver available? Better in source code or a binary library compatible with the CPU configuration is required.
 
 ## Debugger
+## Linking script
 ## Hello World
-### Linking script
 ## bootC
 ## libsoc
 ## Minimum driver 
