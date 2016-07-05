@@ -12,5 +12,6 @@
 ## Hello World
 ## bootC
 ## libsoc
-## Minimum driver 
-## 
+## Bring up the hyperCOS
+## Add flash driver
+## Add network driver
