@@ -1,4 +1,4 @@
-### Prerequisite
+## Prerequisite
 * What's the CPU, does it have FPU?
 * What's the RAM address and size?
 * What's the ROM address and size, does it support execute in place(XIP)?
@@ -7,9 +7,10 @@
 * Is the debugger available?
 * Is the flash driver available? Better in source code or a binary library compatible with the CPU configuration is required.
 
-### Debugger
-### Hello World
-### bootC
-### libsoc
-### Minimum driver 
-### 
+## Debugger
+## Hello World
+### Linking script
+## bootC
+## libsoc
+## Minimum driver 
+## 
