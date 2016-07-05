@@ -6,6 +6,7 @@
 * How to use the uart? Is it 16500 compatible? What is its base address and which IRQ it uses?
 * Is the debugger available?
 * Is the flash driver available? Better in source code or a binary library compatible with the CPU configuration is required.
+
 ### Debugger
 ### Hello World
 ### bootC
