@@ -8,8 +8,13 @@
 * Is the flash driver available? Better in source code or a binary library compatible with the CPU configuration is required.
 
 ## Debugger
-## Console
+Bring up the debugger, check following primitives. 
+* read/write word from/to the SRAM and check the values are correct.
+* read/write general registers.
+* download a program to target
 ## Linking script
+
+## Console
 ## Hello World
 ## bootC
 ## libsoc
