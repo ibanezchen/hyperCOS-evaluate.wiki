@@ -23,6 +23,7 @@ bootC> mkdir bin/$PLT
 The bootC build target is set by the Makefile variable PLT
 
 ## Linking script
+* Describe the memory layout in linking script: bootC/bin/$PLT/ram.ld
 
 ## Console
 ## Hello World
