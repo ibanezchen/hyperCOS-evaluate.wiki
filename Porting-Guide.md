@@ -19,6 +19,7 @@ bootC> mkdir bin/$PLT
 ```
 * put platform dependent files in to bootC/bin/$PLT
 * put platform dependent makefile target to bootC/bin/$PLT/Makefile.inc
+
 The bootC build target is set by the Makefile variable PLT
 
 ## Linking script
