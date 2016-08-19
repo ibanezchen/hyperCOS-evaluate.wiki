@@ -12,11 +12,19 @@ Bring up the debugger, check following primitives.
 * read/write word from/to the SRAM and check the values are correct.
 * read/write general registers.
 * download a program to target
+
+## Add target to bootC
+```
+bootC> mkdir bin/$PLT
+```
+* put platform dependent files in to bootC/bin/$PLT
+* put platform dependent makefile target to bootC/bin/$PLT/Makefile.inc
+ 
 ## Linking script
 
 ## Console
 ## Hello World
-## bootC
+
 ## libsoc
 ## Bring up the hyperCOS
 ## Add flash driver
