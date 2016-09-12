@@ -27,12 +27,22 @@ The bootC build target is set by the Makefile variable PLT
 
 It's usually done by copy from other platform and then update with correct memory maps.
 
-### bootC: uart console
-There are three functions to implement to bring up a console for bootC
+### bootC: clock initial
 
+src/$PLT/plt.c
+
+* clk_init()
+initial the clock and return the bus clock
+
+### bootC: uart console
+There are three functions to implement to bring up a console for bootC:
+
+src/$PLT/uart.c
 * uart_init
 * uart_putc
 * uart_getc
+
+###
 
 ## Hello World
 
