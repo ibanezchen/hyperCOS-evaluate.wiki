@@ -48,7 +48,7 @@ Three functions to implement to bring up the console
 
 src/$PLT/tmr.c
 
-void tmr_delay(int ms)
+* void tmr_delay(int ms)
 
 ## Hello World
 
