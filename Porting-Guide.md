@@ -13,7 +13,7 @@ Bring up the debugger, check following primitives.
 * read/write general registers.
 * download a program to target
 
-## Add target to bootC
+## bootC bring up
 ```
 bootC> mkdir bin/$PLT
 ```
@@ -22,12 +22,16 @@ bootC> mkdir bin/$PLT
 
 The bootC build target is set by the Makefile variable PLT
 
-## Linking script
+### bootC: linking script
 * Describe the memory layout in linking script: bootC/bin/$PLT/ram.ld
 
 It's usually done by copy from other platform and then update with correct memory maps.
 
-## Console
+### bootC: uart console
+* src/$PLT/uart.c 
+  uart_init
+  uart_putc
+  uart_getc
 ## Hello World
 
 ## libsoc
