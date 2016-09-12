@@ -113,9 +113,9 @@ bootC>
     s (sleep) ms                   
 ```
 
-## Hello World
+## hyperCOS bring up
+### hyperCOS: libsoc
+### hyperCOS: Hello World
 
-## libsoc
-## Bring up the hyperCOS
-## Add network driver
+## lwIP: Add network driver
 ...TBD...
