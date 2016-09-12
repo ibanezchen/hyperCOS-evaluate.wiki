@@ -50,6 +50,20 @@ src/$PLT/tmr.c
 
 * void tmr_delay(int ms)
 
+### bootC: target dependent Makefile target
+
+* brd-dbg
+
+start the openocd
+
+* brd-console
+
+start the console to the EVB
+
+### bootC: startup file
+
+src/$PLT/startup.S 
+
 ## Hello World
 
 ## libsoc
