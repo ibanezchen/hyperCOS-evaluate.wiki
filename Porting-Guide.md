@@ -60,9 +60,32 @@ src/$PLT/tmr.c
 
 src/$PLT/startup.S 
 
+### bootC: flash (optional) 
+
+src/$PLT/flash.c
+
+```
+///< page size 
+unsigned flash_page;
+
+///< flash size
+unsigned flash_sz; 
+
+///< flash erase block aligned requirement in bits, e.g. 4K == (1<<12), flash_align = 12
+unsigned flash_align;
+ 
+///< flash address offset
+unsigned flash_off;
+
+void _flash_init(void)
+int _flash_erase(unsigned off, unsigned sz)
+int _flash_write(unsigned off, unsigned sz, void *data)
+int _flash_read(unsigned off, unsigned sz, void *data)
+```
+
 ## Hello World
 
 ## libsoc
 ## Bring up the hyperCOS
-## Add flash driver
 ## Add network driver
+...TBD...
