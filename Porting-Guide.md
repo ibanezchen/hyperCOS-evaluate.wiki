@@ -93,6 +93,25 @@ int _flash_erase(unsigned off, unsigned sz)
 int _flash_write(unsigned off, unsigned sz, void *data)
 int _flash_read(unsigned off, unsigned sz, void *data)
 ```
+### bootC: first boot
+```
+ram   0x20000000, 0x00020000
+flash 0x00000000, 0x00000000, page=0K
+
+bootC>
+5 
+    h (help)
+    g (go) addr
+    d (dump) addr size
+    x (xxd dump) addr size
+    S (set) addr size pattern
+    l (load) addr                                                               
+    E (erase) flash-offset size                                                 
+    f (flash read) flash-offset size addr                                       
+    F (flash write) flash-offset size addr                                      
+    U (update) partition-no(U help)                                             
+    s (sleep) ms                   
+```
 
 ## Hello World
 
