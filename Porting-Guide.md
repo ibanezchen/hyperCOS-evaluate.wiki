@@ -28,6 +28,17 @@ The bootC build target is set by the Makefile variable PLT
 
 It's usually done by copy from other platform and then update with correct memory maps.
 
+### bootC: platform initial 
+
+src/$PLT/plt.c
+```
+///< platform sram
+unsigned plt_ram;
+
+///< platform sram size
+unsigned plt_ram_sz;
+```
+
 ### bootC: clock initial
 
 src/$PLT/plt.c
