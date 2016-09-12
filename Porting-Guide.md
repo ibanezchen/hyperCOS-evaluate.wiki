@@ -35,9 +35,10 @@ src/$PLT/plt.c
 initial the clock and return the bus clock
 
 ### bootC: uart console
-There are three functions to implement to bring up a console for bootC:
 
 src/$PLT/uart.c
+Three functions to implement to bring up the console
+
 * uart_init
 * uart_putc
 * uart_getc
