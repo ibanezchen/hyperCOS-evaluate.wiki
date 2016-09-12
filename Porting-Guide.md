@@ -14,6 +14,7 @@ Bring up the debugger, check following primitives.
 * download a program to target
 
 ## bootC bring up
+The bootC boot loader is designed to be interrupt-free and single thread and should be the easiest starting point to port the hyperC OS. 
 ```
 bootC> mkdir bin/$PLT
 ```
@@ -43,7 +44,11 @@ Three functions to implement to bring up the console
 * uart_putc
 * uart_getc
 
-###
+### bootC: tmr delay
+
+src/$PLT/tmr.c
+
+void tmr_delay(int ms)
 
 ## Hello World
 
