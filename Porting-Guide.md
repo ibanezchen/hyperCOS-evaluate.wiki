@@ -52,13 +52,9 @@ src/$PLT/tmr.c
 
 ### bootC: target dependent Makefile target
 
-* brd-dbg
+* brd-dbg: start the openocd
 
-start the openocd
-
-* brd-console
-
-start the console to the EVB
+* brd-console: start the console to the EVB
 
 ### bootC: startup file
 
