@@ -27,6 +27,7 @@ The bootC build target is set by the Makefile variable PLT
 * Describe the memory layout in linking script: bootC/bin/$PLT/ram.ld
 
 It's usually done by copy from other platform and then update with correct memory maps.
+The tip is to put target dependent libraries in the GROUP primitive in the linking script.
 
 ### bootC: platform initial 
 
