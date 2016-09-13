@@ -186,6 +186,24 @@ libsoc/bin/cfg-$SOC.sh
  * define a function named cfg_$SOC used to add the SOC_INC, SOC_LIB shell variables
 
 ### hyperCOS: Hello World
+  
+ * Build the hello.elf.bin rom image
+```
+ $>cd libsoc
+ $>export SOC=
+ $>LSCRIPT=rom.ld make hello.elf.bin 
+``` 
+ * Create the hello rom image on the flash
 
+ * implement the boot(unsigned addr) function on bootC/src/$PLT/plt.c
+```
+void boot(unsigned addr)
+{
+    	char *arg, *p;
+    	if (!addr)
+         		addr = BASE_FLASH + 0x8000;
+	    asm volatile ("bx  %0\n"::"r" (addr | 1));
+}
+```
 ## lwIP: Add network driver
 ...TBD...
