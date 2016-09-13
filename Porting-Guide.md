@@ -205,5 +205,18 @@ void boot(unsigned addr)
 	    asm volatile ("bx  %0\n"::"r" (addr | 1));
 }
 ```
+ * boot
+```
+bootC>go 0                                                                      
+go 0x08008000                                                                   
+argv[0] = app                                                                   
+slow 256 00000000                                                               
+fast 128                                                                        
+fast 128                                                                        
+slow 256 00000000                                                               
+fast 128                                                                        
+fast 128                                                                        
+slow 256 00000000  
+```
 ## lwIP: Add network driver
 ...TBD...
