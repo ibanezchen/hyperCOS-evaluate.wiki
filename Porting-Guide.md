@@ -165,17 +165,16 @@ libsoc/src/$SOC:
    and set the *rtc2tick to log2(rtcs_freq/tick_freq)
    the rtc is used on the tickless idle and shall satisfy: 
 
- * soc.c: tickless(optional )
+ * soc.c: tick-less(optional )
 
-    1. the rtc freq is equal or higher than the system tick in 2-order, 
+   It requires a extra timer, e.g. rtc, to implement the tick-less idle. This timer shall statisfy: 
+
+    1. its freq is equal or higher than the system tick in 2-order, 
+    1. it does not stop during soc idle
 
       e.g. *rtc2tick == 1 if rtcs ticks is 2 times higher than system ticks.
 
-    1.  the rts doesn't stop during soc idle
-
    unsigned soc_rtcs(); // return the rtcs counter value
-
-
    
 libsoc/bin/$SOC:
  * ram.ld: linking script for ram mode
