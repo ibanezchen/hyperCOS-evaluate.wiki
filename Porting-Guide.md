@@ -177,12 +177,13 @@ libsoc/src/$SOC:
    unsigned soc_rtcs(); // return the rtcs counter value
    
 libsoc/bin/$SOC:
+
  * ram.ld: linking script for ram mode
  * rom.ld: linking script for rom mode
 
 libsoc/bin/cfg-$SOC.sh
 
-  define a function named cfg_$SOC used to add the SOC_INC, SOC_LIB shell variables
+ * define a function named cfg_$SOC used to add the SOC_INC, SOC_LIB shell variables
 
 ### hyperCOS: Hello World
 
