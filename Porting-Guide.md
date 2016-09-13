@@ -123,8 +123,11 @@ libsoc/src/$SOC:
  * Makefile.inc
    
    SOC_INC: soc specific include path
+
    SOC_LIB: soc specific library
+
    SOC_CFG: soc specific compilation config
+
    SOC_ALL: the target to build for make all
 
    bin/$(SOC)/startup.o:
