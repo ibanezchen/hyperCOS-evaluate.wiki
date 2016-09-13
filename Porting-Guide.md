@@ -117,9 +117,16 @@ bootC>
 ## hyperCOS bring up
 ### hyperCOS: libsoc
 Add following files to describe a SOC
-* libsoc/src/$SOC
- ** Makefile.inc
-*   plt.c  soc.c  _soc.h  startup.S  uart.c
+
+libsoc/src/$SOC:
+ * Makefile.inc
+ * plt.c  
+ * soc.c
+ * startup.S
+
+libsoc/bin/$SOC:
+ * ram.ld
+ * rom.ld
 
 ### hyperCOS: Hello World
 
