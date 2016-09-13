@@ -143,14 +143,16 @@ libsoc/src/$SOC:
 
        print the console message
 
- * soc.c
  * startup.S
 
+ * soc.c
+
 libsoc/bin/$SOC:
- * ram.ld
- * rom.ld
+ * ram.ld: linking script for ram mode
+ * rom.ld: linking script for rom mode
 
 libsoc/bin/cfg-$SOC.sh
+
   define a function named cfg_$SOC used to add the SOC_INC, SOC_LIB shell variables
 
 ### hyperCOS: Hello World
