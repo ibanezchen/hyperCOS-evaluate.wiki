@@ -146,7 +146,7 @@ libsoc/src/$SOC:
  * startup.S
 
  * soc.c
-```
+
    unsigned clk_init(void); // initial the system clock and return the clock freq
 
    void soc_idle(int next_exprire); // the soc specific idle
