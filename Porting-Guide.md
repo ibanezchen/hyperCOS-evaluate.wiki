@@ -146,7 +146,7 @@ libsoc/src/$SOC:
  * startup.S
 
  * soc.c
-
+```
    unsigned clk_init(void); // initial the system clock and return the clock freq
 
    void soc_idle(int next_exprire); // the soc specific idle
@@ -165,13 +165,18 @@ libsoc/src/$SOC:
    and set the *rtc2tick to log2(rtcs_freq/tick_freq)
    the rtc is used on the tickless idle and shall satisfy: 
 
-    * the rtc freq is equal or higher than the system tick in 2-order, e.g. *rtc2tick == 1 if rtcs ticks is 2 times higher than system ticks.
+ * soc.c: tickless(optional )
 
-    * the rts doesn't stop during soc idle
+    1. the rtc freq is equal or higher than the system tick in 2-order, 
+
+      e.g. *rtc2tick == 1 if rtcs ticks is 2 times higher than system ticks.
+
+    1.  the rts doesn't stop during soc idle
+
+   unsigned soc_rtcs(); // return the rtcs counter value
 
 
-
-
+   
 libsoc/bin/$SOC:
  * ram.ld: linking script for ram mode
  * rom.ld: linking script for rom mode
