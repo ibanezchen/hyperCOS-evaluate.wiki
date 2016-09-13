@@ -118,15 +118,37 @@ bootC>
 ### hyperCOS: libsoc
 Add following files to describe a SOC
 
+
 libsoc/src/$SOC:
  * Makefile.inc
+   
+   SOC_INC: soc specific include path
+   SOC_LIB: soc specific library
+   SOC_CFG: soc specific compilation config
+   SOC_ALL: the target to build for make all
+
+   bin/$(SOC)/startup.o:
+
  * plt.c  
+   
+   void plt_init(void)
+
+   int _main(void): extract the argc, argv and then pass to main
+
+   int _vprintf(const char *fmt, va_list ap) 
+   int plt_print(const char *buf, int nbytes)
+
+       print the console message
+
  * soc.c
  * startup.S
 
 libsoc/bin/$SOC:
  * ram.ld
  * rom.ld
+
+libsoc/bin/cfg-$SOC.sh
+  define a function named cfg_$SOC used to add the SOC_INC, SOC_LIB shell variables
 
 ### hyperCOS: Hello World
 
